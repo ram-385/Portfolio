@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.home-section {
+  width: 100%;
+  padding: 0;
+}
+
+/* Remove extra space from first section */
+.home-section:first-of-type {
+  padding-top: 10px;
+}
+
+/* Small gap before footer */
+.home-section:last-of-type {
+  padding-bottom: 10px;
+}
+
+@media (max-width: 1200px) {
+  .home-section {
+    padding: 35px 4%;
+  }
+}
+
+@media (max-width: 992px) {
+  .home-section {
+    padding: 30px 4%;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-section {
+    padding: 20px 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .home-section {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 500px) {
+  .home-section {
+    padding: 20px 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .home-section {
+    padding: 16px 12px;
+  }
+}

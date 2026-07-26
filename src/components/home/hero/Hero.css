@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+
+.Hero {
+    width: 100%;
+    min-height: calc(100vh - 100px);
+    padding: 40px 8% 20px;
+    margin-top: 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Left */
+
+.leftside {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.intro {
+    color: #4ade80;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.Heading h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(3rem, 6vw, 4.8rem);
+    line-height: 1;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.Heading h1 span {
+    background: linear-gradient(135deg, #3b82f6, #60a5fa, #38bdf8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.summary {
+    max-width: 650px;
+    color: #b6c5dd;
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.resume_btn {
+    display: flex;
+}
+
+.resume_btn button {
+    padding: 15px 34px;
+    border: 2px solid #4ade80;
+    border-radius: 50px;
+    background: transparent;
+    color: #4ade80;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: .35s;
+    box-shadow: 0 0 18px rgba(74, 222, 128, .18);
+}
+
+.resume_btn button:hover {
+    background: #4ade80;
+    color: #07111f;
+    transform: translateY(-5px);
+}
+
+/* Right */
+
+.rightside {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Glow */
+
+.rightside::before {
+    content: "";
+    position: absolute;
+
+    width: 420px;
+    height: 420px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(circle,
+            rgba(59, 130, 246, .25),
+            transparent 70%);
+
+    filter: blur(45px);
+    z-index: -1;
+}
+
+/* Image Card */
+
+.profile-picture {
+    position: relative;
+
+    width: min(390px, 90vw);
+    aspect-ratio: 1;
+
+    border-radius: 40px;
+    padding: 8px;
+
+    background: linear-gradient(135deg,
+            #3b82f6,
+            #38bdf8,
+            #4ade80);
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 60px rgba(37, 99, 235, .35),
+        0 0 40px rgba(74, 222, 128, .15);
+
+    transition: .4s;
+}
+
+.profile-picture::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 40px;
+    background: rgba(255, 255, 255, .06);
+    backdrop-filter: blur(10px);
+    z-index: 1;
+}
+
+.profile-picture img {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 32px;
+}
+
+.profile-picture:hover {
+    transform: translateY(-10px) scale(1.02);
+
+    box-shadow:
+        0 35px 70px rgba(37, 99, 235, .45),
+        0 0 50px rgba(74, 222, 128, .25);
+}
+
+
+
+@media (max-width:992px) {
+
+    .Hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 45px;
+        padding: 110px 6% 10px;
+    }
+
+    .leftside {
+        align-items: center;
+    }
+
+    .resume_btn {
+        justify-content: center;
+    }
+
+    .summary {
+        max-width: 100%;
+    }
+
+    .profile-picture {
+        width: 320px;
+    }
+
+    .rightside::before {
+        width: 340px;
+        height: 340px;
+    }
+}
+
+
+
+@media (max-width:768px) {
+
+    .Hero {
+        padding: 120px 20px 40px;
+        gap: 35px;
+    }
+
+    .Heading h1 {
+        font-size: 3rem;
+    }
+
+    .summary {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    .profile-picture {
+        width: 280px;
+    }
+
+    .rightside::before {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media (max-width:500px) {
+
+    .Heading h1 {
+        font-size: 2.5rem;
+    }
+
+    .Hero {
+        padding: 200px 20px 40px;
+        gap: 35px;
+    }
+
+    .summary {
+        font-size: .95rem;
+    }
+
+    .profile-picture {
+        width: 220px;
+    }
+
+    .rightside::before {
+        width: 240px;
+        height: 240px;
+    }
+
+    .resume_btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .resume_btn button {
+        width: 100%;
+        max-width: 240px;
+    }
+}

@@ -1,0 +1,291 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&display=swap");
+
+.About {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.about-hero {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 130px 8% 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-tag {
+    color: #4ade80;
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.about-content h1 {
+    color: #fff;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(3rem, 6vw, 4.8rem);
+    line-height: 1.1;
+    font-weight: 800;
+    margin-bottom: 28px;
+}
+
+.about-content h1 span {
+    background: linear-gradient(135deg, #3b82f6, #38bdf8, #4ade80);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-description {
+    max-width: 650px;
+    color: #b6c5dd;
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.about-image {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.about-image::before {
+    content: "";
+    position: absolute;
+
+    width: 420px;
+    height: 420px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(circle,
+            rgba(59, 130, 246, .25),
+            transparent 70%);
+
+    filter: blur(45px);
+
+    z-index: -1;
+}
+
+.about-image img {
+    width: 390px;
+    height: 390px;
+
+    object-fit: cover;
+
+    border-radius: 35px;
+
+    padding: 8px;
+
+    background: linear-gradient(135deg,
+            #3b82f6,
+            #38bdf8,
+            #4ade80);
+
+    box-shadow:
+        0 25px 60px rgba(37, 99, 235, .35),
+        0 0 40px rgba(74, 222, 128, .15);
+
+    transition: .35s;
+}
+
+.about-image img:hover {
+    transform: translateY(-10px) scale(1.02);
+
+    box-shadow:
+        0 35px 70px rgba(37, 99, 235, .45),
+        0 0 55px rgba(74, 222, 128, .25);
+}
+
+
+.my-journey {
+    width: 100%;
+    padding: 20px 8% 90px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    color: #fff;
+    font-size: 2.6rem;
+    font-weight: 800;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.journey-content {
+    max-width: 900px;
+    margin: auto;
+
+    padding: 40px;
+
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, .04);
+
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, .25);
+}
+
+.journey-content p {
+    color: #b6c5dd;
+    font-size: 1.05rem;
+    line-height: 2;
+}
+
+.journey-content p:first-child {
+    margin-bottom: 22px;
+}
+
+.about-cta {
+    width: 100%;
+    padding: 40px 8% 100px;
+
+    text-align: center;
+}
+
+.about-cta h2 {
+    color: #fff;
+    font-size: 2.5rem;
+    margin-bottom: 18px;
+}
+
+.about-cta p {
+    color: #b6c5dd;
+    max-width: 700px;
+    margin: auto auto 35px;
+    line-height: 1.8;
+}
+
+.cta-btn {
+    display: inline-block;
+
+    padding: 15px 36px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+
+    background: linear-gradient(135deg,
+            #2563eb,
+            #38bdf8);
+
+    color: white;
+
+    font-weight: 600;
+
+    transition: .35s;
+
+    box-shadow:
+        0 12px 35px rgba(37, 99, 235, .35);
+}
+
+.cta-btn:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 20px 45px rgba(37, 99, 235, .45);
+}
+
+
+@media (max-width:992px) {
+
+    .about-hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 50px;
+        padding: 120px 7% 60px;
+    }
+
+    .about-description {
+        margin: auto;
+    }
+
+    .about-image img {
+        width: 320px;
+        height: 320px;
+    }
+
+    .about-image::before {
+        width: 340px;
+        height: 340px;
+    }
+}
+
+@media (max-width:768px) {
+
+    .about-hero {
+        padding: 120px 20px 50px;
+    }
+
+    .my-journey {
+        padding: 10px 20px 70px;
+    }
+
+    .about-cta {
+        padding: 20px 20px 70px;
+    }
+
+    .journey-content {
+        padding: 30px 22px;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .about-cta h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width:500px) {
+    .about-hero {
+        padding: 250px 20px 50px;
+    }
+    .about-content h1 {
+        font-size: 2.4rem;
+    }
+
+    .about-image img {
+        width: 240px;
+        height: 240px;
+        border-radius: 25px;
+    }
+
+    .about-image::before {
+        width: 260px;
+        height: 260px;
+    }
+
+    .about-description,
+    .journey-content p,
+    .about-cta p {
+        font-size: .95rem;
+    }
+
+    .cta-btn {
+        width: 100%;
+        max-width: 240px;
+    }
+}
