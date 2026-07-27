@@ -31,8 +31,8 @@ const projects = [
 
     tech: ["React", "CSS", "JavaScript"],
 
-    github: "#",
-    demo: "#",
+    github: "https://github.com/ram-385/Portfolio.git",
+    demo: "https://subtle-monstera-6de826.netlify.app/",
   },
 
   {
