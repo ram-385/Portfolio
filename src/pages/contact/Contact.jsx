@@ -28,6 +28,9 @@ export default function Contact() {
         });
     };
 
+    console.log("PUBLIC:", import.meta.env.VITE_EMAILJS_PUBLIC_KEY);
+    console.log("SERVICE:", import.meta.env.VITE_EMAILJS_SERVICE_ID);
+    console.log("TEMPLATE:", import.meta.env.VITE_EMAILJS_TEMPLATE_ID);
     const handleSubmit = (e) => {
         e.preventDefault();
 
